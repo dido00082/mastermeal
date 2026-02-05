@@ -1,0 +1,8 @@
+
+{
+  "name": "MasterMeal",
+  "description": "AI-Powered Weekly Meal Planner and Smart Grocery List",
+  "requestFramePermissions": [
+    "notifications"
+  ]
+}
